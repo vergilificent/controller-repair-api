@@ -4,3 +4,4 @@ repairs.db
 *.db
 .env
 practice/
+task manager api/
